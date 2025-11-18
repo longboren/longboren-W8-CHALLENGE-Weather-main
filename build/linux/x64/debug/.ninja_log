@@ -1,0 +1,29 @@
+# ninja log v7
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/libflutter_linux_gtk.so	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_basic_message_channel.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_binary_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_binary_messenger.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_dart_project.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_engine.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_json_message_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_json_method_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_message_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_method_call.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_method_channel.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_method_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_method_response.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_plugin_registrar.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_plugin_registry.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_standard_message_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_standard_method_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_string_codec.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_value.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/fl_view.h	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/linux/flutter/ephemeral/flutter_linux/flutter_linux.h	adf7366809bf9b09
+1	12254	1763487441141660717	flutter/_phony_	adf7366809bf9b09
+1	12254	1763487441141660717	/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/flutter/_phony_	adf7366809bf9b09
+12255	12850	1763487453396847870	runner/CMakeFiles/w8_weather.dir/__/flutter/generated_plugin_registrant.cc.o	ca1d62d52737de18
+12255	12855	1763487453396351437	runner/CMakeFiles/w8_weather.dir/main.cc.o	3a67cf2b0920b61a
+12255	12944	1763487453396711722	runner/CMakeFiles/w8_weather.dir/my_application.cc.o	dcff8b00e499acc9
+12945	13090	1763487454086268019	intermediates_do_not_run/w8_weather	715dc3774f74c99e
+13090	13252	1763487454231989695	CMakeFiles/install.util	57f1345f5f435445

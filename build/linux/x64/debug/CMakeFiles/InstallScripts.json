@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/cmake_install.cmake",
+		"/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/flutter/cmake_install.cmake",
+		"/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/runner/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

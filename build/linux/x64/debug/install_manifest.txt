@@ -1,0 +1,17 @@
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/w8_weather
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/assets/winter.png
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/assets/spring.png
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/assets/summer.png
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/assets/fall.png
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/rexzy/Documents/flutter/W8-CHALLENGE-Weather-main (copy 1)/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.json
